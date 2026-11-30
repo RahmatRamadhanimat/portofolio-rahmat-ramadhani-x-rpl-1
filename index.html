@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=2026.2">
+  <link rel="stylesheet" href="style.css?v=2026.3">
 </head>
 <body>
 
@@ -193,7 +193,7 @@
             </div>
             <div class="stats-grid">
               <div class="stat-box spotlight-card">
-                <div class="stat-num-row"><span class="stat-count" data-count="8">8</span><span class="stat-plus">+</span></div>
+                <div class="stat-num-row"><span class="stat-count" data-count="9">9</span><span class="stat-plus">+</span></div>
                 <span class="stat-lbl">Proyek Selesai</span>
               </div>
               <div class="stat-box spotlight-card">
@@ -325,6 +325,7 @@
             <button class="filter-tab" data-filter="iot" type="button">IoT</button>
             <button class="filter-tab" data-filter="web" type="button">Web</button>
             <button class="filter-tab" data-filter="ai" type="button">AI</button>
+            <button class="filter-tab" data-filter="game" type="button">Game</button>
           </div>
           <div class="projects-tools">
             <div class="search-input-wrap">
@@ -332,7 +333,7 @@
               <input type="search" id="project-search" class="search-input" placeholder="Cari proyek atau teknologi..." aria-label="Cari proyek">
               <button type="button" id="project-search-clear" class="search-clear hidden" aria-label="Hapus pencarian">×</button>
             </div>
-            <span id="project-count-label" class="count-pill">8 proyek</span>
+            <span id="project-count-label" class="count-pill">9 proyek</span>
           </div>
         </div>
 
@@ -522,6 +523,36 @@
                 </button>
                 <a href="https://ai-ekspresi.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" onclick="event.stopPropagation()">
                   <span>Live Demo ↗</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 9 -->
+          <article class="card project-item spotlight-card" data-category="game web ai" data-modal-id="project-9" tabindex="0" role="button" aria-label="Buka popup detail proyek Math Maze: Quest for the Keys" data-reveal>
+            <div class="thumb-box">
+              <img src="assets/projects/project-9.jpg" alt="Math Maze: Quest for the Keys" class="item-thumb" loading="lazy">
+              <span class="cat-badge">Game</span>
+            </div>
+            <div class="item-body">
+              <h3 class="item-title">Math Maze: Quest for the Keys (Google AI Studio)</h3>
+              <p class="item-desc">Game edukasi dungeon &amp; labirin matematika 2D Pixel Art berbasis web dengan dukungan multiplayer real-time hingga 45 pemain per kelas, dibangun menggunakan Google AI Studio, React, TypeScript, dan Socket.IO.</p>
+              <div class="item-tags">
+                <span class="chip-tag">Google AI Studio</span>
+                <span class="chip-tag">React &amp; TypeScript</span>
+                <span class="chip-tag">Socket.IO</span>
+                <span class="chip-tag">2D Pixel Art</span>
+              </div>
+              <div class="item-btns">
+                <button type="button" class="btn btn-primary btn-sm btn-open-modal" data-modal-id="project-9">
+                  <span>Lihat Detail</span>
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6"></path><path d="M10 14L21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+                </button>
+                <a href="https://math-maze.my.id/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" onclick="event.stopPropagation()">
+                  <span>Live Demo ↗</span>
+                </a>
+                <a href="https://github.com/RahmatRamadhanimat/MATH-DUNGEON" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" onclick="event.stopPropagation()">
+                  <span>GitHub ↗</span>
                 </a>
               </div>
             </div>
@@ -933,6 +964,6 @@
   </div>
 
   <!-- Script JavaScript -->
-  <script src="script.js?v=2026.2"></script>
+  <script src="script.js?v=2026.3"></script>
 </body>
 </html>

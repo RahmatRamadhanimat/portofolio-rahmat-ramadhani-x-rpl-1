@@ -253,7 +253,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     projectItems.forEach(item => {
-      const category = item.getAttribute('data-category') || '';
+      const categoryAttr = item.getAttribute('data-category') || '';
+      const categories = categoryAttr.split(/\s+/).filter(Boolean);
       const textBlob = [
         item.querySelector('.item-title')?.textContent || '',
         item.querySelector('.item-desc')?.textContent || '',
@@ -261,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
         Array.from(item.querySelectorAll('.chip-tag')).map(el => el.textContent).join(' ')
       ].join(' ').toLowerCase();
 
-      const matchesCat = activeProjectCategory === 'all' || category === activeProjectCategory;
+      const matchesCat = activeProjectCategory === 'all' || categories.includes(activeProjectCategory);
       const matchesQuery = !query || textBlob.includes(query);
       const isVisible = matchesCat && matchesQuery;
 
@@ -608,6 +609,46 @@ document.addEventListener('DOMContentLoaded', () => {
         {
           label: 'Lihat Dokumentasi Gambar ↗',
           url: 'assets/projects/project-8.png',
+          isPrimary: false
+        }
+      ]
+    },
+    'project-9': {
+      type: 'project',
+      badge: 'Game • Google AI Studio',
+      subBadge: '2D Pixel Art Multiplayer',
+      title: 'Math Maze: Quest for the Keys',
+      img: 'assets/projects/project-9.jpg',
+      info: [
+        { label: 'Platform', value: 'Web Game (Browser Multiplayer)' },
+        { label: 'Pengembangan', value: 'Google AI Studio' },
+        { label: 'Tech Stack', value: 'React, TypeScript, Vite & Socket.IO' },
+        { label: 'Live Website', value: 'math-maze.my.id' }
+      ],
+      description: 'Game edukasi petualangan dungeon dan labirin matematika bergaya 2D Pixel Art yang dikembangkan menggunakan Google AI Studio. Dirancang untuk pembelajaran interaktif di kelas dengan dukungan multiplayer real-time (Socket.IO) hingga 45 pemain dalam satu room, labirin prosedural acak, 17 kategori soal matematika, serta dashboard kontrol khusus guru.',
+      highlightsTitle: 'Fitur & Keunggulan Project',
+      highlights: [
+        'Dibangun melalui Google AI Studio dengan stack modern React, TypeScript, Tailwind CSS, Express, dan Socket.IO.',
+        'Visual 2D Pixel Art dengan 4 tema bioma (Dungeon Batu, Hutan Kristal, Kuil Gurun Pasir, Benteng Es), efek obor dinamis, radar minimap, serta 8 hero pixel yang dapat dikustomisasi.',
+        'Generasi labirin prosedural otomatis (Recursive Backtracking + validasi BFS) dalam 5 ukuran map (35×35 hingga 75×75 tile).',
+        '17 kategori soal matematika (tingkat Mudah, Sedang, hingga Sulit) plus fitur bank soal kustom dan analitik siswa untuk guru.',
+        'Mendukung 3 mode permainan kelas hingga 45 siswa per room: Co-op Adventure, Class Competition, dan Team Battle dengan QR Code gabung kelas.'
+      ],
+      tags: ['Google AI Studio', 'Game', 'React', 'TypeScript', 'Socket.IO', '2D Pixel Art', 'Express', 'AI'],
+      links: [
+        {
+          label: 'Mainkan Live Demo (math-maze.my.id) ↗',
+          url: 'https://math-maze.my.id/',
+          isPrimary: true
+        },
+        {
+          label: 'Lihat Repository GitHub ↗',
+          url: 'https://github.com/RahmatRamadhanimat/MATH-DUNGEON',
+          isPrimary: false
+        },
+        {
+          label: 'Lihat Dokumentasi Gambar ↗',
+          url: 'assets/projects/project-9.jpg',
           isPrimary: false
         }
       ]
@@ -1187,7 +1228,7 @@ document.addEventListener('DOMContentLoaded', () => {
     { title: 'Beranda', sub: 'Kembali ke bagian paling atas halaman', badge: 'Bagian', action: () => scrollToSection('#home') },
     { title: 'Tentang Saya', sub: 'Profil, filosofi rekayasa, dan statistik', badge: 'Bagian', action: () => scrollToSection('#about') },
     { title: 'Keahlian & Tech Stack', sub: 'Frontend, Programming, dan Tools', badge: 'Bagian', action: () => scrollToSection('#skills') },
-    { title: 'Proyek Pilihan', sub: 'Jelajahi 8 proyek portofolio', badge: 'Bagian', action: () => scrollToSection('#projects') },
+    { title: 'Proyek Pilihan', sub: 'Jelajahi 9 proyek portofolio', badge: 'Bagian', action: () => scrollToSection('#projects') },
     { title: 'Pendidikan & Kualifikasi', sub: 'SMK Krian 1 Sidoarjo — RPL', badge: 'Bagian', action: () => scrollToSection('#education') },
     { title: 'Sertifikasi & Pencapaian', sub: '7 sertifikat Sololearn & Dicoding Academy', badge: 'Bagian', action: () => scrollToSection('#certificates') },
     { title: 'Kontak & Kirim Pesan', sub: 'Email, media sosial, dan formulir pesan', badge: 'Bagian', action: () => scrollToSection('#contact') },

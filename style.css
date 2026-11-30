@@ -1908,6 +1908,7 @@ kbd {
 .modal-media-box {
   position: relative;
   width: 100%;
+  flex-shrink: 0;
   border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--border-card);

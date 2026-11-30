@@ -8,7 +8,7 @@ Website portofolio pribadi **Rahmat Ramadhani**, siswa jurusan **Rekayasa Perang
 
 - **Tema Ganda (Dark & Light Mode)**: Pengalih tema di header dengan penyimpanan preferensi otomatis ke `localStorage` dan skrip anti-kedipan (*no-FOUC*) saat halaman dimuat.
 - **Command Palette (`Ctrl + K` / `/`)**: Pencarian cepat bergaya modern untuk melompat ke seksi halaman, membuka detail proyek atau sertifikat, mengganti tema, menyalin email, serta mengakses CV.
-- **Filter & Pencarian Proyek Instan**: Penyaringan proyek berdasarkan kategori (`Semua`, `UI/UX`, `Farm`, `Python`, `IoT`, `Web`, `AI`), kotak pencarian kata kunci real-time, penghitung hasil, dan tombol reset.
+- **Filter & Pencarian Proyek Instan**: Penyaringan proyek berdasarkan kategori (`Semua`, `UI/UX`, `Farm`, `Python`, `IoT`, `Web`, `AI`, `Game`), kotak pencarian kata kunci real-time, penghitung hasil, dan tombol reset.
 - **Filter Sertifikat per Penerbit**: Penyaringan kredensial berdasarkan penerbit (`Semua`, `Sololearn`, `Dicoding Academy`) beserta penghitung jumlah sertifikat.
 - **Modal Detail Interaktif + Navigasi Prev/Next & Lightbox**: Popup detail proyek dan sertifikat dengan tombol **Sebelumnya (`←`)** / **Berikutnya (`→`)**, salin ID kredensial ke *clipboard*, dan perbesar gambar penuh (*lightbox*).
 - **CV Web Siap Cetak (`cv_template.html`)**: Halaman pratinjau CV interaktif yang dapat dicetak atau disimpan ke PDF langsung melalui browser, melengkapi berkas `assets/CV_Rahmat_Ramadhani.pdf`.
@@ -26,7 +26,7 @@ Website portofolio pribadi **Rahmat Ramadhani**, siswa jurusan **Rekayasa Perang
 
 ---
 
-## Daftar Proyek (8 Proyek)
+## Daftar Proyek (9 Proyek)
 
 1. **Mobile App Design** (`UI/UX`) — Prototipe aplikasi mobile interaktif di Figma untuk lomba Web Design 17 Agustus.
 2. **Menanam Kangkung: Tugas Ketahanan Pangan Mapel PPLG** (`Farm`) — Proyek budidaya tanaman kangkung untuk mendukung ketahanan pangan.
@@ -36,6 +36,7 @@ Website portofolio pribadi **Rahmat Ramadhani**, siswa jurusan **Rekayasa Perang
 6. **Blogger : TJK Rahmat Ramadhani** (`Web`) — Blog edukatif berisi artikel, tutorial, dan dokumentasi praktikum Teknik Jaringan Komputer.
 7. **AI Model Rock Paper Scissors : With TeachableMachine** (`AI`) — Game Batu Gunting Kertas berbasis deteksi gestur tangan *real-time* di browser menggunakan Teachable Machine dan TensorFlow.js.
 8. **AI Ekspresi Wajah : Real-Time Facial Emotion Detection** (`AI`) — Aplikasi web Computer Vision untuk mendeteksi ekspresi wajah (*senang*, *sedih*, *netral*) secara *real-time* menggunakan Teachable Machine dan TensorFlow.js (*live demo* di Vercel).
+9. **Math Maze: Quest for the Keys** (`Game`) — Game edukasi dungeon & labirin matematika 2D Pixel Art multiplayer *real-time* hingga 45 pemain per kelas yang dibuat menggunakan Google AI Studio, React, TypeScript, Express, dan Socket.IO (*live demo* di `math-maze.my.id`).
 
 ---
 
@@ -66,7 +67,7 @@ Website portofolio pribadi **Rahmat Ramadhani**, siswa jurusan **Rekayasa Perang
     ├── CV_Rahmat_Ramadhani.pdf       # Berkas CV PDF resmi
     ├── profile.jpg                   # Foto profil utama
     ├── certificates/                 # Gambar sertifikat (cert-1.jfif s/d cert-5.png, cert-9.png, cert-10.jpg)
-    └── projects/                     # Gambar thumbnail proyek (project-1.jpg s/d project-8.png)
+    └── projects/                     # Gambar thumbnail proyek (project-1.jpg s/d project-9.jpg)
 ```
 
 ---
