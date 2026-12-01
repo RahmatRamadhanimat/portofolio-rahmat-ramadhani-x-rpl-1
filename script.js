@@ -726,14 +726,14 @@ document.addEventListener('DOMContentLoaded', () => {
     'cert-1': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
-      subBadge: 'Dicoding Academy • 2026',
+      subBadge: 'Dicoding Academy • Agustus 2026',
       title: 'Belajar Dasar AI (Artificial Intelligence)',
       img: 'assets/certificates/cert-1.jfif',
       certId: 'NVP7WY21RZR0',
       verifyUrl: 'https://www.dicoding.com/certificates/NVP7WY21RZR0',
       info: [
         { label: 'Penerbit Sertifikat', value: 'Dicoding Academy' },
-        { label: 'Tahun Kelulusan', value: '2026' },
+        { label: 'Tanggal Terbit', value: '16 Agustus 2026' },
         { label: 'ID Kredensial', value: 'NVP7WY21RZR0', isCopyable: true }
       ],
       description: 'Sertifikasi resmi dari Dicoding Academy yang memvalidasi penguasaan konsep fundamental kecerdasan buatan. Materi kursus meliputi pemahaman komprehensif mengenai Machine Learning (Supervised, Unsupervised, & Reinforcement Learning), Deep Learning, Natural Language Processing (NLP), Computer Vision, serta prinsip etika dan tanggung jawab moral dalam pemanfaatan teknologi AI masa kini.',
@@ -761,14 +761,14 @@ document.addEventListener('DOMContentLoaded', () => {
     'cert-2': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
-      subBadge: 'Dicoding Academy • 2026',
+      subBadge: 'Dicoding Academy • Agustus 2026',
       title: 'Memulai Pemrograman Dengan Python',
       img: 'assets/certificates/cert-2.jfif',
       certId: '07Z6QR412ZQR',
       verifyUrl: 'https://www.dicoding.com/certificates/07Z6QR412ZQR',
       info: [
         { label: 'Penerbit Sertifikat', value: 'Dicoding Academy' },
-        { label: 'Tahun Kelulusan', value: '2026' },
+        { label: 'Tanggal Terbit', value: '31 Agustus 2026' },
         { label: 'ID Kredensial', value: '07Z6QR412ZQR', isCopyable: true }
       ],
       description: 'Sertifikasi kompetensi pemrograman Python dari Dicoding Academy yang dirancang untuk membangun fondasi penulisan kode berstandar industri. Meliputi sintaksis dasar Python, tipe data terstruktur, alur kendali logika program, pembuatan fungsi modular, hingga pengelolaan berkas dan penanganan eksepsi.',
@@ -796,14 +796,14 @@ document.addEventListener('DOMContentLoaded', () => {
     'cert-3': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
-      subBadge: 'DBS Foundation × Dicoding • 2026',
+      subBadge: 'DBS Foundation × Dicoding • Agustus 2026',
       title: 'Introduction To Financial Literacy',
       img: 'assets/certificates/cert-3.jfif',
       certId: 'ERZR79RWMZYV',
       verifyUrl: 'https://www.dicoding.com/certificates/ERZR79RWMZYV',
       info: [
         { label: 'Penerbit Sertifikat', value: 'DBS Foundation × Dicoding' },
-        { label: 'Tahun Kelulusan', value: '2026' },
+        { label: 'Tanggal Terbit', value: '16 Agustus 2026' },
         { label: 'ID Kredensial', value: 'ERZR79RWMZYV', isCopyable: true }
       ],
       description: 'Program sertifikasi kerja sama antara DBS Foundation dan Dicoding Indonesia dalam Coding Camp 2026. Kursus ini memberikan wawasan strategis mengenai literasi keuangan digital, pengelolaan arus kas (cash flow), budgeting cerdas, pemahaman investasi, manajemen risiko, serta peran teknologi finansial (FinTech) dalam perekonomian modern.',
@@ -831,14 +831,14 @@ document.addEventListener('DOMContentLoaded', () => {
     'cert-4': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
-      subBadge: 'Dicoding Academy • 2026',
+      subBadge: 'Dicoding Academy • September 2026',
       title: 'Belajar Strategi Pengembangan Diri',
       img: 'assets/certificates/cert-4.jfif',
       certId: 'JLX1KL1KJP72',
       verifyUrl: 'https://www.dicoding.com/certificates/JLX1KL1KJP72',
       info: [
         { label: 'Penerbit Sertifikat', value: 'Dicoding Academy' },
-        { label: 'Tahun Kelulusan', value: '2026' },
+        { label: 'Tanggal Terbit', value: '04 September 2026' },
         { label: 'ID Kredensial', value: 'JLX1KL1KJP72', isCopyable: true }
       ],
       description: 'Sertifikasi soft skills dan pengembangan profesional dari Dicoding Academy. Memfokuskan pada pembentukan pola pikir bertumbuh (Growth Mindset), disiplin manajemen waktu (Time Management), penetapan target berbasis metode SMART, komunikasi profesional yang efektif, serta ketahanan mental dalam menghadapi tantangan di industri rekayasa perangkat lunak.',
@@ -866,14 +866,14 @@ document.addEventListener('DOMContentLoaded', () => {
     'cert-5': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
-      subBadge: 'Dicoding Academy • 2026',
+      subBadge: 'Dicoding Academy • Oktober 2026',
       title: 'Spec-Driven Development dengan Kiro',
       img: 'assets/certificates/cert-5.png',
       certId: 'KEXLM1KEYZG2',
       verifyUrl: 'https://www.dicoding.com/certificates/KEXLM1KEYZG2',
       info: [
         { label: 'Penerbit Sertifikat', value: 'Dicoding Academy' },
-        { label: 'Tahun Kelulusan', value: '2026' },
+        { label: 'Tanggal Terbit', value: '18 Oktober 2026' },
         { label: 'ID Kredensial', value: 'KEXLM1KEYZG2', isCopyable: true }
       ],
       description: 'Sertifikasi kompetensi resmi dari Dicoding Academy mengenai implementasi metodologi Spec-Driven Development (SDD) dengan Kiro. Pelatihan ini memvalidasi keahlian dalam merancang arsitektur perangkat lunak berbasis spesifikasi terstandarisasi, memanfaatkan AI agent untuk efisiensi perancangan sistem dan penulisan kode, serta memastikan keandalan produk perangkat lunak.',
@@ -1193,6 +1193,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Listener kartu sertifikat
   document.querySelectorAll('.cert-item').forEach(item => {
     item.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
       e.preventDefault();
       const modalId = item.getAttribute('data-modal-id');
       if (modalId) openModalById(modalId, item);

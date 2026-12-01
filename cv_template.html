@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV — Rahmat Ramadhani | Software Engineering Student</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,9 +15,10 @@
       --bg-chip: #f8fafc;
       --text-main: #0f172a;
       --text-sec: #475569;
-      --text-muted: #64748b;
+      --text-muted: #556377;
       --border: #e2e8f0;
       --accent: #2563eb;
+      --accent-solid: #2563eb;
       --accent-soft: rgba(37, 99, 235, 0.08);
       --font-main: 'Plus Jakarta Sans', -apple-system, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -27,9 +29,10 @@
       --bg-chip: #141927;
       --text-main: #f8fafc;
       --text-sec: #cbd5e1;
-      --text-muted: #94a3b8;
+      --text-muted: #8b9bb4;
       --border: rgba(255, 255, 255, 0.1);
-      --accent: #3b82f6;
+      --accent: #60a5fa;
+      --accent-solid: #2563eb;
       --accent-soft: rgba(59, 130, 246, 0.12);
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -71,11 +74,12 @@
     }
     .tool-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
     .tool-btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
+      background: var(--accent-solid);
+      border-color: var(--accent-solid);
       color: #ffffff;
     }
     .tool-btn-primary:hover { filter: brightness(1.08); color: #ffffff; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
     .cv-sheet {
       max-width: 900px;
@@ -161,6 +165,7 @@
       margin-bottom: 0.5rem;
     }
     .cv-list {
+      list-style: none;
       display: flex;
       flex-direction: column;
       gap: 0.42rem;
@@ -349,31 +354,31 @@
           <tr>
             <td><a href="https://www.dicoding.com/certificates/NVP7WY21RZR0" target="_blank" rel="noopener noreferrer">Belajar Dasar AI</a></td>
             <td>Dicoding Academy</td>
-            <td>2026</td>
+            <td>16 Agustus 2026</td>
             <td><span class="cert-code">NVP7WY21RZR0</span></td>
           </tr>
           <tr>
             <td><a href="https://www.dicoding.com/certificates/07Z6QR412ZQR" target="_blank" rel="noopener noreferrer">Memulai Pemrograman Dengan Python</a></td>
             <td>Dicoding Academy</td>
-            <td>2026</td>
+            <td>31 Agustus 2026</td>
             <td><span class="cert-code">07Z6QR412ZQR</span></td>
           </tr>
           <tr>
             <td><a href="https://www.dicoding.com/certificates/ERZR79RWMZYV" target="_blank" rel="noopener noreferrer">Introduction To Financial Literacy</a></td>
             <td>DBS Foundation × Dicoding</td>
-            <td>2026</td>
+            <td>16 Agustus 2026</td>
             <td><span class="cert-code">ERZR79RWMZYV</span></td>
           </tr>
           <tr>
             <td><a href="https://www.dicoding.com/certificates/JLX1KL1KJP72" target="_blank" rel="noopener noreferrer">Belajar Strategi Pengembangan Diri</a></td>
             <td>Dicoding Academy</td>
-            <td>2026</td>
+            <td>04 September 2026</td>
             <td><span class="cert-code">JLX1KL1KJP72</span></td>
           </tr>
           <tr>
             <td><a href="https://www.dicoding.com/certificates/KEXLM1KEYZG2" target="_blank" rel="noopener noreferrer">Spec-Driven Development dengan Kiro</a></td>
             <td>Dicoding Academy</td>
-            <td>2026</td>
+            <td>18 Oktober 2026</td>
             <td><span class="cert-code">KEXLM1KEYZG2</span></td>
           </tr>
         </tbody>
