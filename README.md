@@ -26,10 +26,10 @@ Situs utama ([`index.html`](index.html)) menyajikan 7 seksi terstruktur yang sal
 | :---: | :--- | :--- | :--- |
 | 1 | **Beranda** | `index.html#home` | Perkenalan utama, *role rotator*, fokus minat, tombol unduh CV PDF / buka CV Web, tautan GitHub, LinkedIn, Instagram, Email, serta foto profil. |
 | 2 | **Tentang Saya** | `index.html#about` | Ringkasan latar belakang siswa X RPL 1 SMK Krian 1 Sidoarjo, prinsip kerja (*Problem-Solving*, *Clean Code*, *Continuous Learning*), dan statistik ringkas. |
-| 3 | **Keahlian** | `index.html#skills` | Pengelompokan keahlian (*Frontend Development*, *Backend, AI & Logika*, serta *Tools & Alur Kerja*) dengan indikator progres teranimasi. |
+| 3 | **Keahlian** | `index.html#skills` | Pengelompokan keahlian (*Frontend Development*, *Programming & Logic*, serta *Office Tools*) dengan indikator progres teranimasi. |
 | 4 | **Proyek** | `index.html#projects` | Galeri 9 proyek dengan filter 8 kategori, pencarian *real-time*, penghitung hasil, serta modal detail & tautan demo/prototipe. |
 | 5 | **Pendidikan** | `index.html#education` | Linimasa pendidikan (SMK Krian 1 Sidoarjo & SMPN 2 Krian) beserta aktivitas pembelajaran dan pengembangannya. |
-| 6 | **Sertifikat & Pencapaian** | `index.html#certificates` | 7 sertifikat resmi dengan filter penerbit (`Semua`, `Sololearn`, `Dicoding Academy`), tanggal terbit lengkap, ID kredensial, tautan **Verifikasi ↗**, modal detail, dan *lightbox*. |
+| 6 | **Sertifikat & Pencapaian** | `index.html#certificates` | 8 sertifikat resmi dengan filter penerbit (`Semua`, `Sololearn`, `Dicoding Academy`), tanggal terbit lengkap, ID kredensial, tautan **Verifikasi ↗**, modal detail, dan *lightbox*. |
 | 7 | **Kontak** | `index.html#contact` | Informasi kontak aman (tanpa data pribadi sensitif), tombol salin email cepat, tautan profil sosial, dan formulir pesan tervalidasi sisi klien. |
 | 8 | **CV Web Siap Cetak** | [`cv_template.html`](cv_template.html) | Versi ringkas CV berformat cetak A4 (*Print / Save as PDF*) yang sinkron dengan data proyek dan sertifikat utama. |
 
@@ -83,12 +83,13 @@ Situs utama ([`index.html`](index.html)) menyajikan 7 seksi terstruktur yang sal
 
 ---
 
-## Sertifikasi Resmi (7 Sertifikat)
+## Sertifikasi Resmi (8 Sertifikat)
 
 | Judul Sertifikat | Penerbit | Tanggal Terbit | ID Kredensial | Verifikasi |
 | :--- | :--- | :--- | :--- | :--- |
 | **Introduction to Python** | Sololearn | 08 November 2026 | `CC-RQLCTKWP` | [Verifikasi ↗](https://www.sololearn.com/certificates/CC-RQLCTKWP) |
 | **Introduction to HTML** | Sololearn | 26 November 2026 | `CC-7IATYSQ3` | [Verifikasi ↗](https://www.sololearn.com/certificates/CC-7IATYSQ3) |
+| **Python Intermediate** | Sololearn | 02 Desember 2026 | `CC-QW4GUP3A` | [Verifikasi ↗](https://www.sololearn.com/certificates/CC-QW4GUP3A) |
 | **Belajar Dasar AI** | Dicoding Academy | 16 Agustus 2026 | `NVP7WY21RZR0` | [Verifikasi ↗](https://www.dicoding.com/certificates/NVP7WY21RZR0) |
 | **Memulai Pemrograman Dengan Python** | Dicoding Academy | 31 Agustus 2026 | `07Z6QR412ZQR` | [Verifikasi ↗](https://www.dicoding.com/certificates/07Z6QR412ZQR) |
 | **Introduction To Financial Literacy** | DBS Foundation × Dicoding | 16 Agustus 2026 | `ERZR79RWMZYV` | [Verifikasi ↗](https://www.dicoding.com/certificates/ERZR79RWMZYV) |
@@ -131,7 +132,7 @@ Sesuai ketentuan pengumpulan proyek (A1 & A7), seluruh aset gambar, logo, ikon, 
 | **Logo Proyek: Google Colab** | `assets/projects/project-4.jpg` | Google Colaboratory (`colab.research.google.com`) — © Google LLC | Penggunaan merek/logo nominatif & referensial non-komersial sebagai penanda platform Notebook Python pada proyek *AI Study Club*. |
 | **Logo Proyek: Wokwi** | `assets/projects/project-5.jpg` | Wokwi Simulator (`wokwi.com`) — © Wokwi | Penggunaan merek/logo referensial & edukatif non-komersial sebagai penanda simulator IoT Arduino/ESP32 pada proyek *Skarisa Robotic*. |
 | **Logo Proyek: Blogger** | `assets/projects/project-6.jpg` | Blogger (`blogger.com`) — © Google LLC | Penggunaan merek/logo referensial non-komersial sebagai penanda platform blog edukatif *TJK Rahmat Ramadhani*. |
-| **Bukti Sertifikat Resmi** | `assets/certificates/cert-1.jfif` s/d `cert-5.png`, `cert-9.png`, `cert-10.jpg` | Dicoding Academy & Sololearn (diterbitkan atas nama Rahmat Ramadhani) | Dokumen kredensial kelulusan resmi masing-masing penyelenggara; disertai tautan verifikasi daring. |
+| **Bukti Sertifikat Resmi** | `assets/certificates/cert-1.jfif` s/d `cert-5.png`, `cert-9.png`, `cert-10.jpg`, `cert-11.jpg` | Dicoding Academy & Sololearn (diterbitkan atas nama Rahmat Ramadhani) | Dokumen kredensial kelulusan resmi masing-masing penyelenggara; disertai tautan verifikasi daring. |
 | **Ikon Antarmuka (UI SVG)** | Ikon panah, pencarian, tema (matahari/bulan), amplop, unduh, tutup, dan zoom inline `<svg>` pada [`index.html`](index.html) & [`script.js`](script.js) | Set ikon garis 24×24 bergaya **Feather Icons** (inline SVG) | **MIT License** — bebas digunakan, dimodifikasi, dan didistribusikan untuk proyek statis. |
 | **Ikon Media Sosial & Favicon** | Ikon SVG GitHub, LinkedIn, Instagram di [`index.html`](index.html); Favicon [`assets/favicon.svg`](assets/favicon.svg); Emoji Unicode (`🎓`, `📍`, `⏱️`) | Ikon merek sosial referensial platform terkait; Favicon buatan sendiri (`assets/favicon.svg`); Emoji bawaan sistem operasi | Ikon merek sosial dipakai sebagai tautan profil resmi pemilik; `assets/favicon.svg` adalah karya asli repositori ini; emoji dirender oleh font sistem perangkat. |
 | **Font (Tipografi)** | **Plus Jakarta Sans** & **JetBrains Mono** | Google Fonts (`fonts.googleapis.com` — Tokotype / JetBrains) | **SIL Open Font License 1.1 (OFL-1.1)** — bebas digunakan secara terbuka di situs web dan CV cetak. |
@@ -151,7 +152,7 @@ Sesuai ketentuan pengumpulan proyek (A1 & A7), seluruh aset gambar, logo, ikon, 
     ├── CV_Rahmat_Ramadhani.pdf             # Berkas CV PDF resmi
     ├── favicon.svg                         # Ikon situs (Favicon SVG)
     ├── profile.jpg                         # Foto profil utama
-    ├── certificates/                       # Bukti sertifikat (cert-1.jfif s/d cert-5.png, cert-9.png, cert-10.jpg)
+    ├── certificates/                       # Bukti sertifikat (cert-1.jfif s/d cert-5.png, cert-9.png, cert-10.jpg, cert-11.jpg)
     ├── projects/                           # Gambar & logo proyek (project-1.jpg s/d project-7.jpg, project-8.png, project-9.jpg)
     └── screenshots/                        # Tangkapan layar pengujian tampilan desktop & mobile (PNG)
 ```

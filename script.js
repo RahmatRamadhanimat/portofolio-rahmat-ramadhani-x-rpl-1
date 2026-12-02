@@ -723,6 +723,41 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       ]
     },
+    'cert-11': {
+      type: 'certificate',
+      badge: 'Sertifikasi Resmi',
+      subBadge: 'Sololearn • Desember 2026',
+      title: 'Python Intermediate',
+      img: 'assets/certificates/cert-11.jpg',
+      certId: 'CC-QW4GUP3A',
+      verifyUrl: 'https://www.sololearn.com/certificates/CC-QW4GUP3A',
+      info: [
+        { label: 'Penerbit Sertifikat', value: 'Sololearn' },
+        { label: 'Tanggal Terbit', value: '02 Desember 2026' },
+        { label: 'ID Kredensial', value: 'CC-QW4GUP3A', isCopyable: true }
+      ],
+      description: 'Sertifikasi penyelesaian kursus Python Intermediate dari Sololearn yang memvalidasi pemahaman teoretis dan praktis pemrograman Python tingkat menengah. Materi meliputi struktur koleksi lanjutan (dictionaries, tuples, sets), pemrograman fungsional, Object-Oriented Programming (OOP), pengelolaan berkas (file handling), serta penanganan exception dan modularisasi kode.',
+      highlightsTitle: 'Kompetensi & Materi Yang Dikuasai',
+      highlights: [
+        'Struktur data Python tingkat menengah: dictionary, tuple unpacking, set, list comprehension, dan nested collections',
+        'Konsep pemrograman fungsional menggunakan lambda, map, filter, generator, dan decorator',
+        'Pemrograman Berorientasi Objek (OOP) dengan class, object, inheritance, encapsulation, dan dunder/magic methods',
+        'Pengelolaan file I/O (open, read, write, context manager with) dan penanganan exception yang aman (try-except-finally)'
+      ],
+      tags: ['Python Intermediate', 'OOP', 'Functional Programming', 'Collections', 'Sololearn'],
+      links: [
+        {
+          label: 'Verifikasi Sertifikat Resmi (Sololearn) ↗',
+          url: 'https://www.sololearn.com/certificates/CC-QW4GUP3A',
+          isPrimary: true
+        },
+        {
+          label: 'Lihat Gambar Sertifikat ↗',
+          url: 'assets/certificates/cert-11.jpg',
+          isPrimary: false
+        }
+      ]
+    },
     'cert-1': {
       type: 'certificate',
       badge: 'Sertifikasi Resmi',
@@ -1228,10 +1263,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const commandItems = [
     { title: 'Beranda', sub: 'Kembali ke bagian paling atas halaman', badge: 'Bagian', action: () => scrollToSection('#home') },
     { title: 'Tentang Saya', sub: 'Profil, filosofi rekayasa, dan statistik', badge: 'Bagian', action: () => scrollToSection('#about') },
-    { title: 'Keahlian & Tech Stack', sub: 'Frontend, Programming, dan Tools', badge: 'Bagian', action: () => scrollToSection('#skills') },
+    { title: 'Keahlian & Tech Stack', sub: 'Frontend, Programming, dan Office Tools', badge: 'Bagian', action: () => scrollToSection('#skills') },
     { title: 'Proyek Pilihan', sub: 'Jelajahi 9 proyek portofolio', badge: 'Bagian', action: () => scrollToSection('#projects') },
     { title: 'Pendidikan & Kualifikasi', sub: 'SMK Krian 1 Sidoarjo — RPL', badge: 'Bagian', action: () => scrollToSection('#education') },
-    { title: 'Sertifikasi & Pencapaian', sub: '7 sertifikat Sololearn & Dicoding Academy', badge: 'Bagian', action: () => scrollToSection('#certificates') },
+    { title: 'Sertifikasi & Pencapaian', sub: '8 sertifikat Sololearn & Dicoding Academy', badge: 'Bagian', action: () => scrollToSection('#certificates') },
     { title: 'Kontak & Kirim Pesan', sub: 'Email, media sosial, dan formulir pesan', badge: 'Bagian', action: () => scrollToSection('#contact') },
     ...projectOrder.map(id => ({
       title: modalData[id].title,
