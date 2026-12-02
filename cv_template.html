@@ -3,246 +3,367 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV — Rahmat Ramadhani | Software Engineering Student</title>
+  <title>CV — Rahmat Ramadhani</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-page: #f1f5f9;
-      --bg-sheet: #ffffff;
-      --bg-chip: #f8fafc;
-      --text-main: #0f172a;
-      --text-sec: #475569;
-      --text-muted: #556377;
-      --border: #e2e8f0;
-      --accent: #2563eb;
-      --accent-solid: #2563eb;
-      --accent-soft: rgba(37, 99, 235, 0.08);
-      --font-main: 'Plus Jakarta Sans', -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --bg-viewport: #eef2f6;
+      --bg-toolbar-btn: #ffffff;
+      --text-toolbar: #0f172a;
+      --border-toolbar: #cbd5e1;
+      --accent-btn: #1e293b;
+      --paper-shadow: 0 14px 38px -12px rgba(15, 23, 42, 0.18);
     }
-    [data-theme="dark"] {
-      --bg-page: #07090f;
-      --bg-sheet: #0e121c;
-      --bg-chip: #141927;
-      --text-main: #f8fafc;
-      --text-sec: #cbd5e1;
-      --text-muted: #8b9bb4;
-      --border: rgba(255, 255, 255, 0.1);
-      --accent: #60a5fa;
-      --accent-solid: #2563eb;
-      --accent-soft: rgba(59, 130, 246, 0.12);
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: var(--font-main);
-      background: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.55;
-      padding: 1.5rem 1rem 3rem;
-      transition: background-color 0.25s ease, color 0.25s ease;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
 
+    [data-theme="dark"] {
+      --bg-viewport: #090d16;
+      --bg-toolbar-btn: #141b2d;
+      --text-toolbar: #f1f5f9;
+      --border-toolbar: #27324a;
+      --accent-btn: #2563eb;
+      --paper-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.55);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', Arial, 'Helvetica Neue', Helvetica, sans-serif;
+      background: var(--bg-viewport);
+      color: #111111;
+      line-height: 1.38;
+      padding: 1.25rem 1rem 2.5rem;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease;
+    }
+
+    /* Toolbar web (disembunyikan saat cetak / ekspor PDF) */
     .toolbar {
-      max-width: 900px;
-      margin: 0 auto 1.25rem;
+      max-width: 210mm;
+      margin: 0 auto 1rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 0.75rem;
+      gap: 0.65rem;
       flex-wrap: wrap;
     }
-    .toolbar-group { display: flex; align-items: center; gap: 0.55rem; flex-wrap: wrap; }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
     .tool-btn {
       font-family: inherit;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      padding: 0.55rem 1rem;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg-sheet);
-      color: var(--text-main);
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-toolbar);
+      background: var(--bg-toolbar-btn);
+      color: var(--text-toolbar);
+      text-decoration: none;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      transition: 0.2s ease;
+      transition: border-color 0.18s ease, opacity 0.18s ease;
     }
-    .tool-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+    .tool-btn:hover {
+      border-color: #2563eb;
+      text-decoration: none;
+    }
+
     .tool-btn-primary {
-      background: var(--accent-solid);
-      border-color: var(--accent-solid);
+      background: var(--accent-btn);
+      border-color: var(--accent-btn);
       color: #ffffff;
     }
-    .tool-btn-primary:hover { filter: brightness(1.08); color: #ffffff; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-    .cv-sheet {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--bg-sheet);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 2.5rem;
-      box-shadow: 0 20px 45px -20px rgba(15, 23, 42, 0.18);
+    .tool-btn-primary:hover {
+      opacity: 0.92;
     }
 
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    /* Lembar CV A4 Formal Minimalis (Referensi Desain ATS) */
+    .cv-sheet {
+      width: 210mm;
+      max-width: 100%;
+      min-height: 297mm;
+      margin: 0 auto;
+      background: #ffffff;
+      color: #111111;
+      padding: 9.5mm 12.5mm;
+      box-shadow: var(--paper-shadow);
+    }
+
+    .cv-sheet a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .cv-sheet a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header: Foto Pasfoto Kiri + Identitas & Ringkasan Kanan */
     .cv-header {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.5rem;
-      padding-bottom: 1.65rem;
-      border-bottom: 2px solid var(--border);
-      margin-bottom: 1.75rem;
+      align-items: flex-start;
+      gap: 13px;
+      margin-bottom: 8.5px;
     }
-    .cv-identity { flex: 1; }
+
+    .cv-photo-wrap {
+      width: 82px;
+      height: 109px;
+      flex-shrink: 0;
+      background: #eaedf2;
+      overflow: hidden;
+    }
+
+    .cv-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .cv-header-info {
+      flex: 1;
+      min-width: 0;
+    }
+
     .cv-name {
-      font-size: 2rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      margin-bottom: 0.25rem;
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      color: #000000;
+      line-height: 1.1;
+      margin-bottom: 3px;
     }
-    .cv-role {
-      font-size: 1.02rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 0.75rem;
+
+    .cv-contact {
+      font-size: 8pt;
+      color: #4b5563;
+      line-height: 1.34;
+      margin-bottom: 4.5px;
     }
-    .cv-contact-list {
+
+    .cv-contact-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem 1.15rem;
-      font-size: 0.84rem;
-      color: var(--text-sec);
+      gap: 0 5px;
     }
-    .cv-photo {
-      width: 96px;
-      height: 96px;
-      border-radius: 16px;
-      object-fit: cover;
-      border: 2px solid var(--border);
+
+    .cv-contact span {
+      white-space: nowrap;
+    }
+
+    .cv-contact .sep {
+      color: #9ca3af;
+      user-select: none;
+    }
+
+    .cv-summary {
+      font-size: 8.15pt;
+      color: #1f2937;
+      line-height: 1.35;
+      text-align: left;
+    }
+
+    /* Seksi CV & Garis Pembatas Hitam Penuh */
+    .cv-section {
+      margin-bottom: 7px;
+    }
+
+    .cv-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-sec-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #000000;
+      padding-bottom: 2px;
+      border-bottom: 1.15px solid #111111;
+      margin-bottom: 4.5px;
+      line-height: 1.18;
+    }
+
+    /* Entri Pengalaman / Pendidikan / Organisasi */
+    .cv-entry {
+      margin-bottom: 5px;
+    }
+
+    .cv-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .cv-entry-org {
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #000000;
+      line-height: 1.24;
+    }
+
+    .cv-entry-loc {
+      font-weight: 400;
+      color: #52525b;
+    }
+
+    .cv-entry-date {
+      font-size: 8pt;
+      font-weight: 400;
+      color: #1f2937;
+      white-space: nowrap;
       flex-shrink: 0;
     }
 
-    .cv-section { margin-bottom: 1.65rem; }
-    .cv-section:last-child { margin-bottom: 0; }
-    .cv-sec-title {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 0.9rem;
-    }
-    .cv-summary {
-      font-size: 0.93rem;
-      color: var(--text-sec);
-      line-height: 1.65;
+    .cv-entry-role {
+      font-size: 8.15pt;
+      font-style: italic;
+      font-weight: 500;
+      color: #111827;
+      margin-top: 0.5px;
+      margin-bottom: 2px;
+      line-height: 1.22;
     }
 
-    .cv-two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
+    .cv-entry-context {
+      font-size: 7.9pt;
+      color: #52525b;
+      line-height: 1.28;
+      margin-bottom: 2px;
     }
-    .cv-sub-block h4 {
-      font-size: 0.92rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-    }
-    .cv-meta {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-bottom: 0.5rem;
-    }
-    .cv-list {
+
+    .cv-bullets {
       list-style: none;
+      padding-left: 0;
       display: flex;
       flex-direction: column;
-      gap: 0.42rem;
-      font-size: 0.88rem;
-      color: var(--text-sec);
+      gap: 1.5px;
     }
-    .cv-list li {
-      padding-left: 1rem;
+
+    .cv-bullets li {
       position: relative;
+      padding-left: 9.5px;
+      font-size: 7.95pt;
+      color: #111827;
+      line-height: 1.3;
     }
-    .cv-list li::before {
+
+    .cv-bullets li::before {
       content: "•";
       position: absolute;
-      left: 0;
-      color: var(--accent);
+      left: 1px;
+      top: 0;
+      color: #000000;
       font-weight: 700;
     }
 
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
-    .chip {
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.24rem 0.65rem;
-      border-radius: 7px;
-      background: var(--bg-chip);
-      border: 1px solid var(--border);
-      color: var(--text-sec);
+    /* Daftar Sertifikasi Ringkas 2 Kolom (Rapi & Padat ATS) */
+    .cert-grid-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px 10px;
     }
 
-    .cert-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.86rem;
-    }
-    .cert-table th,
-    .cert-table td {
-      text-align: left;
-      padding: 0.55rem 0.65rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .cert-table th {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      color: var(--text-muted);
-    }
-    .cert-code {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      background: var(--accent-soft);
-      color: var(--accent);
-      padding: 0.14rem 0.45rem;
-      border-radius: 5px;
+    .cert-grid-list li {
+      position: relative;
+      padding-left: 9.5px;
+      font-size: 7.3pt;
+      color: #111827;
+      line-height: 1.28;
     }
 
-    @media (max-width: 700px) {
-      .cv-sheet { padding: 1.5rem; }
-      .cv-header { flex-direction: column-reverse; align-items: flex-start; }
-      .cv-two-col { grid-template-columns: 1fr; }
+    .cert-grid-list li::before {
+      content: "•";
+      position: absolute;
+      left: 1px;
+      top: 0;
+      color: #000000;
+      font-weight: 700;
+    }
+
+    .cert-meta {
+      color: #4b5563;
+      font-size: 7.05pt;
+    }
+
+    /* Kemampuan dan Kompetensi */
+    .skills-bullets li {
+      font-size: 7.95pt;
+      line-height: 1.32;
+    }
+
+    @media screen and (max-width: 700px) {
+      .cv-sheet {
+        padding: 1.15rem;
+        min-height: auto;
+      }
+      .cv-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .cert-grid-list {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media print {
-      @page { size: A4; margin: 12mm; }
-      body { background: #ffffff !important; color: #0f172a !important; padding: 0; }
-      .toolbar { display: none !important; }
+      @page {
+        size: A4 portrait;
+        margin: 9.5mm 12.5mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
       .cv-sheet {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
         box-shadow: none !important;
         border: none !important;
-        padding: 0 !important;
-        max-width: 100%;
-        background: #ffffff !important;
       }
-      a { color: #0f172a !important; text-decoration: none !important; }
+
+      .cv-entry,
+      .cv-section {
+        break-inside: avoid;
+      }
     }
   </style>
 </head>
@@ -252,144 +373,166 @@
       <a href="index.html" class="tool-btn">← Kembali ke Portofolio</a>
     </div>
     <div class="toolbar-group">
-      <button type="button" id="cv-theme-btn" class="tool-btn">Ganti Tema</button>
+      <button type="button" id="cv-theme-btn" class="tool-btn">Ganti Tema Latar</button>
       <a href="assets/CV_Rahmat_Ramadhani.pdf" download="CV_Rahmat_Ramadhani.pdf" class="tool-btn">Unduh PDF Resmi</a>
       <button type="button" id="cv-print-btn" class="tool-btn tool-btn-primary">Cetak / Simpan PDF</button>
     </div>
   </div>
 
   <main class="cv-sheet">
+    <!-- HEADER -->
     <header class="cv-header">
-      <div class="cv-identity">
-        <h1 class="cv-name">Rahmat Ramadhani</h1>
-        <p class="cv-role">Software Engineering Student — SMK Krian 1 Sidoarjo (RPL)</p>
-        <div class="cv-contact-list">
-          <span>Sidoarjo, Jawa Timur, Indonesia</span>
-          <span><a href="mailto:ramadhanirahmat47@gmail.com">ramadhanirahmat47@gmail.com</a></span>
-          <span><a href="https://github.com/ramadhanirahmat47-rgb" target="_blank" rel="noopener noreferrer">github.com/ramadhanirahmat47-rgb</a></span>
-          <span><a href="https://linkedin.com/in/rahmat-ramadhani01" target="_blank" rel="noopener noreferrer">linkedin.com/in/rahmat-ramadhani01</a></span>
-        </div>
+      <div class="cv-photo-wrap">
+        <img src="assets/profile-cv.jpg" alt="Foto Formal Rahmat Ramadhani" class="cv-photo">
       </div>
-      <img src="assets/profile.jpg" alt="Foto Profil Rahmat Ramadhani" class="cv-photo">
-    </header>
-
-    <section class="cv-section">
-      <h2 class="cv-sec-title">Ringkasan Profil</h2>
-      <p class="cv-summary">
-        Siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo dengan minat kuat pada pengembangan web modern,
-        perancangan UI/UX, Artificial Intelligence (AI), serta Internet of Things (IoT). Terbiasa membangun proyek terstruktur,
-        mulai dari prototipe Figma hingga implementasi model Computer Vision berbasis browser dengan TensorFlow.js.
-      </p>
-    </section>
-
-    <div class="cv-two-col cv-section">
-      <div>
-        <h2 class="cv-sec-title">Pendidikan &amp; Prestasi</h2>
-        <div class="cv-sub-block">
-          <h4>SMK Krian 1 Sidoarjo</h4>
-          <p class="cv-meta">Rekayasa Perangkat Lunak (RPL) • 2026 — Sekarang</p>
-          <ul class="cv-list">
-            <li>Juara 1 Kompetisi Antar Kelas Web Design (2026)</li>
-            <li>Mata pelajaran inti: Pemrograman Terstruktur, PBO, PPLG, TJK, KKD, dan Informatika</li>
-            <li>Aktif di Ekstrakurikuler AI Study Club &amp; Skarisa Robotic</li>
-          </ul>
-        </div>
-      </div>
-      <div>
-        <h2 class="cv-sec-title">Keahlian Teknis</h2>
-        <div class="cv-sub-block">
-          <div class="chips" style="margin-bottom: 0.65rem;">
-            <span class="chip">Python (Menengah)</span>
-            <span class="chip">Microsoft Word (Menengah)</span>
-            <span class="chip">Microsoft Excel (Menengah)</span>
-            <span class="chip">Microsoft PowerPoint (Menengah)</span>
-            <span class="chip">HTML (Dasar)</span>
-            <span class="chip">Java OOP (Dasar)</span>
-            <span class="chip">Google Workspace &amp; Docs (Dasar)</span>
-            <span class="chip">CSS (Pemula)</span>
-            <span class="chip">JavaScript (Pemula)</span>
-            <span class="chip">C++ (Pemula)</span>
-            <span class="chip">Responsive UI/UX</span>
+      <div class="cv-header-info">
+        <h1 class="cv-name">RAHMAT RAMADHANI</h1>
+        <div class="cv-contact">
+          <div class="cv-contact-row">
+            <span>Sidoarjo, Jawa Timur</span>
+            <span class="sep">|</span>
+            <span><a href="mailto:ramadhanirahmat47@gmail.com">ramadhanirahmat47@gmail.com</a></span>
+            <span class="sep">|</span>
+            <span><a href="https://rahmatramadhani.my.id" target="_blank" rel="noopener noreferrer">rahmatramadhani.my.id</a></span>
+          </div>
+          <div class="cv-contact-row">
+            <span><a href="https://linkedin.com/in/rahmat-ramadhani01" target="_blank" rel="noopener noreferrer">linkedin.com/in/rahmat-ramadhani01</a></span>
+            <span class="sep">|</span>
+            <span><a href="https://github.com/RahmatRamadhanimat" target="_blank" rel="noopener noreferrer">github.com/RahmatRamadhanimat</a></span>
           </div>
         </div>
+        <p class="cv-summary">
+          Siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 Sidoarjo dengan minat dan dedikasi pada pengembangan web modern, perancangan antarmuka (UI/UX), kecerdasan buatan (AI), serta Internet of Things (IoT). Berpengalaman membangun aplikasi web interaktif, game edukasi multiplayer, model Computer Vision berbasis browser, serta pemrograman mikrokontroler menggunakan HTML, CSS, JavaScript, Python, Java, C++, Figma, dan TensorFlow.js melalui berbagai proyek dan sertifikasi resmi.
+        </p>
       </div>
-    </div>
+    </header>
 
+    <!-- PENGALAMAN PROYEK -->
     <section class="cv-section">
-      <h2 class="cv-sec-title">Proyek Pilihan</h2>
-      <ul class="cv-list">
-        <li><strong>Math Maze: Quest for the Keys (Google AI Studio):</strong> Game edukasi dungeon matematika 2D Pixel Art multiplayer real-time hingga 45 pemain per kelas menggunakan React, TypeScript, Express, dan Socket.IO (<a href="https://math-maze.my.id/" target="_blank" rel="noopener noreferrer">math-maze.my.id</a> · <a href="https://github.com/RahmatRamadhanimat/MATH-DUNGEON" target="_blank" rel="noopener noreferrer">GitHub</a>).</li>
-        <li><strong>AI Ekspresi Wajah (Vercel):</strong> Deteksi ekspresi wajah real-time (senang, sedih, netral) di browser dengan Teachable Machine &amp; TensorFlow.js (<a href="https://ai-ekspresi.vercel.app/" target="_blank" rel="noopener noreferrer">ai-ekspresi.vercel.app</a>).</li>
-        <li><strong>AI Model Rock Paper Scissors:</strong> Game Batu Gunting Kertas berbasis Computer Vision real-time di browser dengan TensorFlow.js &amp; Teachable Machine.</li>
-        <li><strong>Mobile App Design (Figma):</strong> Prototipe aplikasi mobile interaktif berbasis User-Centered Design karya Lomba Web Design 17 Agustus.</li>
-        <li><strong>Skarisa Robotic (IoT):</strong> Pemrograman mikrokontroler Arduino &amp; ESP32, pembacaan sensor, serta komunikasi nirkabel IoT.</li>
-        <li><strong>AI Study Club (Python):</strong> Dokumentasi notebook Python untuk pengolahan data dan pengenalan Machine Learning.</li>
-        <li><strong>Blogger TJK &amp; Proyek Ketahanan Pangan PPLG:</strong> Blog edukatif Teknik Jaringan Komputer serta proyek budidaya Kangkung &amp; 10 jenis TOGA.</li>
+      <h2 class="cv-sec-title">Pengalaman Proyek</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">Math Maze: Quest for the Keys <span class="cv-entry-loc">- Proyek Mandiri (<a href="https://math-maze.my.id/" target="_blank" rel="noopener noreferrer">math-maze.my.id</a>)</span></div>
+          <div class="cv-entry-date">2026</div>
+        </div>
+        <div class="cv-entry-role">Web &amp; Game Developer (Google AI Studio)</div>
+        <ul class="cv-bullets">
+          <li>Mengembangkan game edukasi dungeon matematika 2D Pixel Art berbasis web dengan dukungan multiplayer real-time hingga 45 pemain per kelas menggunakan React, TypeScript, Express, dan Socket.IO.</li>
+          <li>Mengimplementasikan labirin prosedural (Recursive Backtracking &amp; validasi BFS) dalam 5 ukuran peta, 17 kategori soal matematika, dashboard kontrol guru, serta mempublikasikannya di domain math-maze.my.id.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">Aplikasi Web Computer Vision (AI Ekspresi &amp; RPS) <span class="cv-entry-loc">- Proyek Mandiri (<a href="https://ai-ekspresi.vercel.app/" target="_blank" rel="noopener noreferrer">ai-ekspresi.vercel.app</a>)</span></div>
+          <div class="cv-entry-date">2026</div>
+        </div>
+        <div class="cv-entry-role">Web AI Developer</div>
+        <ul class="cv-bullets">
+          <li>Melatih model klasifikasi gambar dengan Google Teachable Machine untuk mendeteksi ekspresi wajah (senang, sedih, netral) serta gestur tangan (Batu, Gunting, Kertas) secara real-time melalui kamera web.</li>
+          <li>Mengintegrasikan inferensi model di browser menggunakan TensorFlow.js, HTML, CSS, dan JavaScript tanpa backend tambahan serta melakukan deployment ke Vercel.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">Mobile App Design "Resik" <span class="cv-entry-loc">- SMK Krian 1 Sidoarjo</span></div>
+          <div class="cv-entry-date">2026</div>
+        </div>
+        <div class="cv-entry-role">UI/UX Designer — Karya Lomba Web Design 17 Agustus</div>
+        <ul class="cv-bullets">
+          <li>Merancang prototipe aplikasi mobile interaktif berbasis User-Centered Design (UCD) lengkap dengan User Journey, wireframe, design system reusable, dan micro-interactions di Figma.</li>
+          <li>Meraih Juara 1 Kompetisi Antar Kelas Web Design (2026) atas keunggulan ergonomi antarmuka, konsistensi visual, dan navigasi prototipe.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">Blogger Edukatif TJK &amp; Ketahanan Pangan PPLG <span class="cv-entry-loc">- SMK Krian 1 Sidoarjo</span></div>
+          <div class="cv-entry-date">2026</div>
+        </div>
+        <div class="cv-entry-role">Penulis Teknis &amp; Tim Agrikultur Digital</div>
+        <ul class="cv-bullets">
+          <li>Menulis artikel tutorial serta dokumentasi praktikum Teknik Jaringan Komputer (TJK) di Web Blogger, serta menyusun katalog digital dan pencatatan pertumbuhan pada proyek budidaya kangkung dan 10 jenis TOGA.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section class="cv-section">
+      <h2 class="cv-sec-title">Pendidikan</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">SMK Krian 1 Sidoarjo <span class="cv-entry-loc">- Sidoarjo</span></div>
+          <div class="cv-entry-date">2026 - Sekarang</div>
+        </div>
+        <div class="cv-entry-role">Rekayasa Perangkat Lunak (RPL / PPLG), Kelas X RPL 1</div>
+        <ul class="cv-bullets">
+          <li>Juara 1 Kompetisi Antar Kelas Web Design (2026).</li>
+          <li>Mata pelajaran inti: Pemrograman Terstruktur, Pemrograman Berorientasi Objek (PBO), PPLG, Teknik Jaringan Komputer (TJK), Kecakapan Kerja Dasar (KKD), dan Informatika.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PENGALAMAN ORGANISASI & EKSTRAKURIKULER -->
+    <section class="cv-section">
+      <h2 class="cv-sec-title">Pengalaman Organisasi &amp; Ekstrakurikuler</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">Skarisa Robotic <span class="cv-entry-loc">- SMK Krian 1 Sidoarjo</span></div>
+          <div class="cv-entry-date">2026 - Sekarang</div>
+        </div>
+        <div class="cv-entry-role">Anggota Divisi Mikrokontroler &amp; IoT</div>
+        <p class="cv-entry-context">
+          Skarisa Robotic merupakan ekstrakurikuler robotika dan otomasi di SMK Krian 1 Sidoarjo yang berfokus pada pengembangan sistem tertanam dan Internet of Things (IoT).
+        </p>
+        <ul class="cv-bullets">
+          <li>Memprogram mikrokontroler Arduino dan ESP32 menggunakan logika C++ serta melakukan simulasi rangkaian pada Wokwi.</li>
+          <li>Mengintegrasikan pembacaan sensor digital/analog, kendali aktuator, serta komunikasi nirkabel Wi-Fi dan Bluetooth untuk monitoring jarak jauh.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-head">
+          <div class="cv-entry-org">AI Study Club <span class="cv-entry-loc">- SMK Krian 1 Sidoarjo</span></div>
+          <div class="cv-entry-date">2026 - Sekarang</div>
+        </div>
+        <div class="cv-entry-role">Anggota Riset Python &amp; Machine Learning</div>
+        <p class="cv-entry-context">
+          AI Study Club adalah komunitas belajar di SMK Krian 1 Sidoarjo yang mendalami pemrograman Python, pengolahan data, dan dasar kecerdasan buatan.
+        </p>
+        <ul class="cv-bullets">
+          <li>Menyusun dokumentasi pembelajaran terstruktur pada Jupyter Notebook / Google Colab untuk eksplorasi sintaksis Python, manipulasi array, dan pengenalan dasar algoritma Machine Learning.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERTIFIKASI RESMI -->
+    <section class="cv-section">
+      <h2 class="cv-sec-title">Sertifikasi Resmi</h2>
+      <ul class="cert-grid-list">
+        <li><a href="https://www.sololearn.com/certificates/CC-QW4GUP3A" target="_blank" rel="noopener noreferrer"><strong>Python Intermediate</strong></a> <span class="cert-meta">— Sololearn (CC-QW4GUP3A)</span></li>
+        <li><a href="https://www.sololearn.com/certificates/CC-7IATYSQ3" target="_blank" rel="noopener noreferrer"><strong>Introduction to HTML</strong></a> <span class="cert-meta">— Sololearn (CC-7IATYSQ3)</span></li>
+        <li><a href="https://www.sololearn.com/certificates/CC-RQLCTKWP" target="_blank" rel="noopener noreferrer"><strong>Introduction to Python</strong></a> <span class="cert-meta">— Sololearn (CC-RQLCTKWP)</span></li>
+        <li><a href="https://www.dicoding.com/certificates/KEXLM1KEYZG2" target="_blank" rel="noopener noreferrer"><strong>Spec-Driven Development dengan Kiro</strong></a> <span class="cert-meta">— Dicoding (KEXLM1KEYZG2)</span></li>
+        <li><a href="https://www.dicoding.com/certificates/JLX1KL1KJP72" target="_blank" rel="noopener noreferrer"><strong>Belajar Strategi Pengembangan Diri</strong></a> <span class="cert-meta">— Dicoding (JLX1KL1KJP72)</span></li>
+        <li><a href="https://www.dicoding.com/certificates/07Z6QR412ZQR" target="_blank" rel="noopener noreferrer"><strong>Memulai Pemrograman Dengan Python</strong></a> <span class="cert-meta">— Dicoding (07Z6QR412ZQR)</span></li>
+        <li><a href="https://www.dicoding.com/certificates/NVP7WY21RZR0" target="_blank" rel="noopener noreferrer"><strong>Belajar Dasar AI</strong></a> <span class="cert-meta">— Dicoding (NVP7WY21RZR0)</span></li>
+        <li><a href="https://www.dicoding.com/certificates/ERZR79RWMZYV" target="_blank" rel="noopener noreferrer"><strong>Introduction To Financial Literacy</strong></a> <span class="cert-meta">— DBS × Dicoding (ERZR79RWMZYV)</span></li>
       </ul>
     </section>
 
+    <!-- KEMAMPUAN DAN KOMPETENSI -->
     <section class="cv-section">
-      <h2 class="cv-sec-title">Sertifikasi Resmi</h2>
-      <table class="cert-table">
-        <thead>
-          <tr>
-            <th>Sertifikat</th>
-            <th>Penerbit</th>
-            <th>Tanggal / Tahun</th>
-            <th>ID Kredensial</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><a href="https://www.sololearn.com/certificates/CC-QW4GUP3A" target="_blank" rel="noopener noreferrer">Python Intermediate</a></td>
-            <td>Sololearn</td>
-            <td>02 Desember 2026</td>
-            <td><span class="cert-code">CC-QW4GUP3A</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.sololearn.com/certificates/CC-7IATYSQ3" target="_blank" rel="noopener noreferrer">Introduction to HTML</a></td>
-            <td>Sololearn</td>
-            <td>26 November 2026</td>
-            <td><span class="cert-code">CC-7IATYSQ3</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.sololearn.com/certificates/CC-RQLCTKWP" target="_blank" rel="noopener noreferrer">Introduction to Python</a></td>
-            <td>Sololearn</td>
-            <td>08 November 2026</td>
-            <td><span class="cert-code">CC-RQLCTKWP</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.dicoding.com/certificates/NVP7WY21RZR0" target="_blank" rel="noopener noreferrer">Belajar Dasar AI</a></td>
-            <td>Dicoding Academy</td>
-            <td>16 Agustus 2026</td>
-            <td><span class="cert-code">NVP7WY21RZR0</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.dicoding.com/certificates/07Z6QR412ZQR" target="_blank" rel="noopener noreferrer">Memulai Pemrograman Dengan Python</a></td>
-            <td>Dicoding Academy</td>
-            <td>31 Agustus 2026</td>
-            <td><span class="cert-code">07Z6QR412ZQR</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.dicoding.com/certificates/ERZR79RWMZYV" target="_blank" rel="noopener noreferrer">Introduction To Financial Literacy</a></td>
-            <td>DBS Foundation × Dicoding</td>
-            <td>16 Agustus 2026</td>
-            <td><span class="cert-code">ERZR79RWMZYV</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.dicoding.com/certificates/JLX1KL1KJP72" target="_blank" rel="noopener noreferrer">Belajar Strategi Pengembangan Diri</a></td>
-            <td>Dicoding Academy</td>
-            <td>04 September 2026</td>
-            <td><span class="cert-code">JLX1KL1KJP72</span></td>
-          </tr>
-          <tr>
-            <td><a href="https://www.dicoding.com/certificates/KEXLM1KEYZG2" target="_blank" rel="noopener noreferrer">Spec-Driven Development dengan Kiro</a></td>
-            <td>Dicoding Academy</td>
-            <td>18 Oktober 2026</td>
-            <td><span class="cert-code">KEXLM1KEYZG2</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <h2 class="cv-sec-title">Kemampuan dan Kompetensi</h2>
+      <ul class="cv-bullets skills-bullets">
+        <li><strong>Hard Skills:</strong> HTML5, CSS3, JavaScript (ES6+), React, TypeScript, Socket.IO, Python, Java (OOP), C++, TensorFlow.js, Teachable Machine, Arduino, ESP32, Wokwi, Figma (UI/UX), Git &amp; GitHub, Vercel, Ms. Word, Ms. Excel, Ms. PowerPoint, Google Workspace</li>
+        <li><strong>Soft Skills:</strong> Pemecahan Masalah (Problem Solving), Berpikir Kritis &amp; Logis, Kerjasama Tim, Komunikasi Efektif, Manajemen Waktu, Adaptabilitas Teknologi</li>
+        <li><strong>Bahasa:</strong> Bahasa Indonesia (Penutur Asli), Bahasa Inggris (Menengah — Dokumentasi Teknis)</li>
+      </ul>
     </section>
   </main>
 

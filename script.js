@@ -474,7 +474,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
           label: 'GitHub Profil ↗',
-          url: 'https://github.com/ramadhanirahmat47-rgb',
+          url: 'https://github.com/RahmatRamadhanimat',
           isPrimary: false
         }
       ]
@@ -507,7 +507,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
           label: 'GitHub Profil ↗',
-          url: 'https://github.com/ramadhanirahmat47-rgb',
+          url: 'https://github.com/RahmatRamadhanimat',
           isPrimary: false
         }
       ]
@@ -540,7 +540,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
           label: 'GitHub Profil ↗',
-          url: 'https://github.com/ramadhanirahmat47-rgb',
+          url: 'https://github.com/RahmatRamadhanimat',
           isPrimary: false
         }
       ]
@@ -573,7 +573,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
           label: 'GitHub Profil ↗',
-          url: 'https://github.com/ramadhanirahmat47-rgb',
+          url: 'https://github.com/RahmatRamadhanimat',
           isPrimary: false
         }
       ]
